@@ -288,6 +288,7 @@ Check solve section for steganography.
 - [Raccoon](https://github.com/evyatarmeged/Raccoon) - A high performance offensive security tool for reconnaissance and vulnerability scanning.
 - [SQLMap](https://github.com/sqlmapproject/sqlmap) - Automatic SQL injection and database takeover tool.
   ```pip install sqlmap```
+- [Subdomain Finder MCP](https://github.com/theluckystrike/subdomain-finder-mcp) - Model Context Protocol server for subdomain discovery, certificate transparency lookup, and attack surface reconnaissance.
 - [W3af](https://github.com/andresriancho/w3af) -  Web Application Attack and Audit Framework.
 - [XSSer](http://xsser.sourceforge.net/) - Automated XSS testor.
 
