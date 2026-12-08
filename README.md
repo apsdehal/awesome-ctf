@@ -321,6 +321,7 @@ Check solve section for steganography.
 
 - [CTF Tools](https://github.com/zardus/ctf-tools) - Collection of setup scripts to install various security research tools.
 - [LazyKali](https://github.com/jlevitsk/lazykali) - A 2016 refresh of LazyKali which simplifies install of tools and configuration.
+- [ToolBook](https://github.com/Yescrypt/ToolBook) - Local, offline command reference covering 495+ security tools across recon, forensics, web, and more, with target-aware commands and a forkable JSON tool database.
 
 ## Tutorials
 
