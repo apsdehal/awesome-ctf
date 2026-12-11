@@ -231,6 +231,7 @@ Check solve section for steganography.
 - [Uncompyle](https://github.com/gstarnberger/uncompyle) - Decompile Python 2.7 binaries (.pyc).
 - [WinDbg](http://www.windbg.org/) - Windows debugger distributed by Microsoft.
 - [Xocopy](http://reverse.lostrealm.com/tools/xocopy.html) - Program that can copy executables with execute, but no read permission.
+- [XRef](https://github.com/alex09x/xref) - Command-line decompiler and cross-reference tool for ELF, Mach-O and PE binaries and .NET assemblies.
 - [Z3](https://github.com/Z3Prover/z3) - A theorem prover from Microsoft Research.
 
 *JavaScript Deobfuscators*
